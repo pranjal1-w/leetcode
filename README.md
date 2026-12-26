@@ -5,8 +5,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1046-last-stone-weight](https://github.com/pranjal1-w/leetcode/tree/master/1046-last-stone-weight) |
+| [3842-toggle-light-bulbs](https://github.com/pranjal1-w/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [1046-last-stone-weight](https://github.com/pranjal1-w/leetcode/tree/master/1046-last-stone-weight) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/pranjal1-w/leetcode/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/pranjal1-w/leetcode/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/pranjal1-w/leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
